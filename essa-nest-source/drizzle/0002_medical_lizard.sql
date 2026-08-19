@@ -1,0 +1,1 @@
+CREATE INDEX `idx_practice_logs_component_id` ON `practice_logs` (`component`,`id`);
